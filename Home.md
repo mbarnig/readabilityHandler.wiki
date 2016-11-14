@@ -10,10 +10,10 @@ This demo app uses the following swift files:
 
 The ViewController class handles the user interface with two @IBoutlets for tow TextViews (stdoutTextView and stderrTextView). One @IBAction button start the test (func testPipe).
 
-A notifications is used to show the output (func outputText). The notification (NotificationCenter.default.addObserver) is handled by the "viewDidLoad" override function.
+A notification is used to show the output (func outputText). The notification (NotificationCenter.default.addObserver) is handled by the "viewDidLoad" override function.
 
 The main class is outputPipe. The following methods are used:
 * myTask()
 * outputMessages()
 
-The first method creates a Demo Process, the second method creates two pipes for the Process to capture the stdout and stderr console messages.
+The first method creates a Demo Process, the second method creates two pipes for the Process to capture and display the stdout and stderr console messages.
