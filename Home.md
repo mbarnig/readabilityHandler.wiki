@@ -1,6 +1,6 @@
 Welcome to the readabilityHandler wiki!
 
-This Demo App displays the standard output and error of a Process() in a textView with a pipe.
+This Demo App displays the standard output and error of a Process() in a textView with two pipes.
 
 This demo app uses the following swift files:
 
