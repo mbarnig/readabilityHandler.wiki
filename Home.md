@@ -1,4 +1,4 @@
-Welcome to the readabilityHandler wiki!
+Welcome to the readabilityHandler wiki which is destinated to developers!
 
 This Demo App displays the standard output and error of a Process() in a textView with two pipes.
 
